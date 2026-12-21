@@ -1,7 +1,4 @@
-
-# COGNITIVE INFRASTRUCTURE
-
-### Building the Infrastructure of Intelligence.
+![Cognitive Infrastructure — Building the Infrastructure of Intelligence](./assets/ci-banner.jpg)
 
 ---
 
@@ -36,6 +33,14 @@ Our initial research and engineering efforts focus on:
 - Persistent contextual intelligence
 - AI-powered engineering tools
 - Knowledge representation and reasoning
+
+## RISE
+
+**Resist. Innovate. Surpass. Empower.**
+
+We believe the power of intelligence should be accessible to everyone. We build to help entrepreneurs and smaller organizations overcome barriers, expand their capabilities, and compete through ingenuity.
+
+LAILA, our signature character, embodies this philosophy: fall seven times, rise eight.
 
 ## Our Engineering Philosophy
 
